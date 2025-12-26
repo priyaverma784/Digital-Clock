@@ -1,0 +1,46 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: whitesmoke;
+     align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: black;
+    color: white;
+}
+#container{
+    height:50vh;
+    width:60%;
+     align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    font-weight: bold;
+}
+h1{
+    margin: 10px;
+}
+#clock{
+    display:flex;
+    margin: 10px;
+    font-size: 120px;
+}
+#hours,#minutes,#seconds,#ampm{
+    margin:5px;
+    height:25vh;
+    width:25vh;;
+    align-items: center;
+    justify-content: center;
+    text-align: center;   
+}
+h4{
+    margin-top: 10px;
+}
